@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/mvtec_ad/
+data/synthetic/
+models/*.pt
+outputs/*
+results/*
+!outputs/.gitkeep
+!results/.gitkeep
